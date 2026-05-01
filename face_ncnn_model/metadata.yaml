@@ -1,0 +1,18 @@
+description: Ultralytics face model trained on /media/mg/face_yolov8_v1/data.yaml
+author: Ultralytics
+date: '2025-12-19T17:08:31.050566'
+version: 8.3.240
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: face
+args:
+  batch: 1
+  half: false
+channels: 3

@@ -1,0 +1,121 @@
+{
+  "cameras": {
+    "cam_260": {
+      "credentials": {
+        "ip": "10.10.37.11"
+      },
+      "roi": {
+        "polygon": []
+      },
+
+      "ptz_roi":{
+        "0.4741,0.7771": [
+            [536,144],
+            [1269,153],[1905,768],[1901,1050],[10,1069],[5,634]
+        ],
+        "0.5228,0.7429":[
+            [710,345],[1485,337],[1904,733],[1893,1050],[89,1046]
+        ],
+        "0.5226,0.6564":[
+            [848,244],[1137,242],[1901,1002],[66,1068]
+        ],
+        "0.4699,0.7493":[
+            [580,118],[1089,1340],[1900,1024],[10,1050],[8,656]
+        ]
+
+      },
+      "rtsp_url": "rtsp://admin:Scaipl%40123@10.10.37.11:554/profile1",
+      "equipment_id": "260",
+      "position_id": 1,
+      "location_id": 6,
+      "resolution": "1920x1080",
+      "enabled": true
+    }
+  },
+  "global_settings": {
+    "tracker_settings": {
+      "max_disappeared": 10,
+      "movement_distance_threshold": 1.5,
+      "stationary_duration_seconds": 5
+    },
+    "detection_models": {
+      "vehicle": {
+        "filename": "ptz.onnx",
+        "path": "/home/data/VIDS/Model/Vehicle_Detection/dwarka_10.20.26.53"
+      }
+    },
+    "model_server": {
+      "sftp": {
+        "host": "10.20.1.102",
+        "port": 22,
+        "username": "scaipl",
+        "password": "Scaipl@123"
+      }
+    },
+    "posting_api": {
+      "api_url": "http://10.10.1.106:4999/Softomation/BharatSmartVisionV1/road/VidsEventHistorySetup",
+      "host_device_ip": "10.10.1.106"
+    },
+    "directories": {
+      "Posting": {
+        "parent_dir": "/PTZ",
+        "posted_dir": "Posted_Data",
+        "unposted_dir": "Unposted_Data"
+      },
+      "logging": {
+        "posted_log": {
+          "parent_directory": "Payload_Log",
+          "sub_directory": "Posted_Log"
+        },
+        "unposted_log": {
+          "parent_directory": "Payload_Log",
+          "sub_directory": "Unposted_Log"
+        },
+        "camera_log": {
+          "parent_directory": "Cam_Log"
+        },
+        "configuration_log": {
+          "parent_directory": "Config_Log"
+        },
+        "url_connection": {
+          "parent_directory": "Api_Log"
+        },
+        "Common_Log": {
+          "parent_directory": "common_log"
+        }
+      }
+    },
+    "config_credential": {
+      "api_url": "http://10.20.1.106:4999/Softomation/BharatSmartVisionV1/road/EventMasterList/?IpAddress=local_ip&SystemId=5",
+      "host_device_ip": "10.20.1.106"
+    },
+    "config_equipment_id": "15",
+    "vids_incident": {
+      "event_type_id": {
+        "Accident": 11,
+        "Animal_on_road": 12,
+        "Congestion_(high)": 13,
+        "Congestion_(medium)": 14,
+        "Congestion_(low)": 15,
+        "No-Congestion": 16,
+        "Fallen_Object": 17,
+        "Fire": 18,
+        "Fog/smoke": 19,
+        "Pedestrian_crossing": 20,
+        "Stop_vehicle": 21,
+        "Wrong_Direction": 22
+      }
+    },
+    "incident_enable_status": {
+      "enable_stop": true,
+      "enable_congestion": false,
+      "enable_fog": false,
+      "enable_fire": false,
+      "enable_smoke": false,
+      "opposite_direction": false,
+      "fallen_object": false,
+      "animal_on_road": false,
+      "human": false
+    }
+  }
+}
